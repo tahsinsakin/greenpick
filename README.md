@@ -8,12 +8,48 @@
 
 # GreenPick
 
-Tahsin Sakin — hyper-local vegan marketplace.
+Fresh food. Direct from nearby farms.
 
-iPhone (Safari, şimdi):
+Hyper-local vegan / plant-based farm marketplace PWA. Farm → nearby buyer. No long supply chain.
+
+## Live
+
 https://tahsinsakin.github.io/greenpick/
 
-Paylaş → Ana Ekrana Ekle.
+On iPhone (Safari): Share → Add to Home Screen.
 
-Kaynak: `tahsinsakin.github.io/greenpick/` (Belvia köküne dokunulmadı).
-Tam monorepo (API + Next + Expo) proje klasöründe duruyor.
+## This repository
+
+Complete source of the current GreenPick PWA (HTML + CSS + JS + images).
+
+Previously lived under `tahsinsakin.github.io/greenpick/`. Now standalone so development can continue from any machine.
+
+## Run locally
+
+```bash
+# Any static server
+npx serve .
+# or
+python3 -m http.server 8000
+```
+
+Open http://localhost:8000
+
+## Structure
+
+- `index.html` — main markup
+- `app.js` — app logic, seed data, local state
+- `styles.css` — styles
+- `sw.js` — service worker
+- `manifest.webmanifest` — PWA manifest
+- `icon.svg` — app icon
+- `img/` — product and farm photos
+
+## Notes
+
+- On-device / localStorage first (privacy-minded, consistent with other projects).
+- Demo data is Ankara-based farms and harvests.
+- Map pins offset until payment (paid contact feature).
+- EU organic labels and CO2e estimates on receipts are for reference only.
+
+Publisher: Tahsin Sakin · tahcem17@gmail.com

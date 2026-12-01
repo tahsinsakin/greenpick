@@ -1,0 +1,17 @@
+{
+  "name": "GreenPick",
+  "short_name": "GreenPick",
+  "description": "Fresh food. Direct from nearby farms.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#1A2E1C",
+  "theme_color": "#1A2E1C",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
